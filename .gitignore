@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.idea
+setup/
+
+instance/
+
+src/constants/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+dist/
+build/
+*.egg-info/
+/server/

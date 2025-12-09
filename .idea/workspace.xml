@@ -4,13 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="031df506-851d-400b-a511-c8083d264279" name="Changes" comment="Add initial version of main.py&#10;&#10;Create the main script for the project, laying the foundation for core functionality. This version includes a basic structure to be expanded in future updates.">
-      <change afterPath="$PROJECT_DIR$/.idea/AutomateAdsTool.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="031df506-851d-400b-a511-c8083d264279" name="Changes" comment="Add IntelliJ project configuration files&#10;&#10;Include `.idea` folder with inspection profiles, module settings, and VCS mappings for IntelliJ. These configurations ensure consistent project setup and development environment within the team.">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitmodules" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/views/layouts/SideBar.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,8 +19,25 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "thanhnguyen0311"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/thanhnguyen0311/ad-campaign-automation",
+    "accountId": "788e786d-f597-4229-b327-f7b8bfc318c3"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 8
 }]]></component>
@@ -31,17 +49,28 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "danny-ewf",
+    "last_opened_file_path": "D:/ewf-app/AutomateAdsTool",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\ewf-app\AutomateAdsTool" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\ewf-app\AutomateAdsTool\src" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -58,7 +87,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1765310461636</updated>
-      <workItem from="1765310462746" duration="1292000" />
+      <workItem from="1765310462746" duration="2203000" />
     </task>
     <task id="LOCAL-00001" summary="Add initial version of main.py&#10;&#10;Create the main script for the project, laying the foundation for core functionality. This version includes a basic structure to be expanded in future updates.">
       <option name="closed" value="true" />
@@ -68,7 +97,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765312613390</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Add IntelliJ project configuration files&#10;&#10;Include `.idea` folder with inspection profiles, module settings, and VCS mappings for IntelliJ. These configurations ensure consistent project setup and development environment within the team.">
+      <option name="closed" value="true" />
+      <created>1765316814954</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1765316814954</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -76,6 +113,10 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add initial version of main.py&#10;&#10;Create the main script for the project, laying the foundation for core functionality. This version includes a basic structure to be expanded in future updates." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add initial version of main.py&#10;&#10;Create the main script for the project, laying the foundation for core functionality. This version includes a basic structure to be expanded in future updates." />
+    <MESSAGE value="Add IntelliJ project configuration files&#10;&#10;Include `.idea` folder with inspection profiles, module settings, and VCS mappings for IntelliJ. These configurations ensure consistent project setup and development environment within the team." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add IntelliJ project configuration files&#10;&#10;Include `.idea` folder with inspection profiles, module settings, and VCS mappings for IntelliJ. These configurations ensure consistent project setup and development environment within the team." />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/AutomateAdsTool$main.coverage" NAME="main Coverage Results" MODIFIED="1765317377191" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
